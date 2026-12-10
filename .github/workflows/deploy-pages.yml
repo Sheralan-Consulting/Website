@@ -34,8 +34,8 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Build static site
-        run: npm run build
+      - name: Build and test static site
+        run: npm test
         env:
           GITHUB_PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
